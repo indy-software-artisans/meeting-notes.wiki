@@ -1,6 +1,8 @@
 # Meeting Notes
 
-[[Idea Buckets]]
+* [[Future Topic Idea Bucket]]
+* [[Lightning Storm Idea Bucket]]
+* [[Fishbowl Idea Bucket]]
 
 ## Meeting Topics
 
