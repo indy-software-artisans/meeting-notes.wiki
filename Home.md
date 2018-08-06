@@ -9,8 +9,11 @@
 
 ## Meeting Topics
 
-### 2018-09-20
+### 2018-10-18
 - Rob Bogue - leadership?
 
-### 2018-08-16
+### 2018-09-20
 - Fishbowl
+
+### 2018-08-16
+- Dave Fancher - Asynchronous Programming
