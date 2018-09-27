@@ -9,6 +9,10 @@
 
 ## Meeting Topics
 
+### 2018-12-20
+
+### 2018-11-15
+
 ### 2018-10-18
 - Rob Bogue - leadership?
 
