@@ -42,3 +42,9 @@
 * Dapper micro-ORM (Dave Fancher)
 * Virtualization - Single box n-tier dev environment (Sasha)
 * Hadoop
+* Dashboard (in SEP Commons) (Jon)
+* Code Dojo/Workshop/Contest (project euler/katacast)
+* Open source license comparison
+* Nintendo Pi
+* Swift intro (JAMoore said he can do it)
+* Storing corporate secrets (e.g. private keys) securely
