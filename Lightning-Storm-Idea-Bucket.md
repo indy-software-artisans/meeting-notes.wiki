@@ -9,4 +9,4 @@
 * Storing corporate secrets (e.g. private keys) securely
 * Anti-patterns
 * Coding habits (source code and deps structuring; branching strategies; etc.)
-
+* Something neat you're currently learning
