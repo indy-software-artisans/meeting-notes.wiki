@@ -12,9 +12,10 @@
 ### 2018-12-20
 
 ### 2018-11-15
+- Lightning Storm - Tools You Can't Live Without
 
 ### 2018-10-18
-- Rob Bogue - leadership?
+- Rob Bogue - Burnout
 
 ### 2018-09-20
 - Fishbowl - Project Roles
