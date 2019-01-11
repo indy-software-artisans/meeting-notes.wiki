@@ -9,10 +9,14 @@
 
 ## Meeting Topics
 
+### 2019-01-17
+- ????
+
 ### 2018-12-20
+- Lightning Storm - Tools You Can't Live Without
 
 ### 2018-11-15
-- Lightning Storm - Tools You Can't Live Without
+- Canceled!
 
 ### 2018-10-18
 - Rob Bogue - Burnout
