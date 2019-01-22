@@ -30,6 +30,7 @@
 ### 2019-03-21
 
 ### 2019-02-21
+- Xamarin Custom Form Renderers - Victor Finney
 
 ### 2019-01-17
 - Fishbowl - Mentorship
