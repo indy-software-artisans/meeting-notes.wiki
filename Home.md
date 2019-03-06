@@ -28,9 +28,10 @@
 ### 2019-04-18
 
 ### 2019-03-21
+- Intro to Heuristic Search - Jordan Thayer
 
 ### 2019-02-21
-- Xamarin Custom Form Renderers - Victor Finney
+- Xamarin AV - Victor Finney
 
 ### 2019-01-17
 - Fishbowl - Mentorship
