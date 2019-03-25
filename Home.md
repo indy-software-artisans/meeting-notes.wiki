@@ -24,8 +24,10 @@
 ### 2019-06-20
 
 ### 2019-05-16
+- Lightning Storm
 
 ### 2019-04-18
+- Getting Started with Parsing using C# - David Aramant
 
 ### 2019-03-21
 - Intro to Heuristic Search - Jordan Thayer
