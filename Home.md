@@ -22,6 +22,7 @@
 ### 2019-07-18
 
 ### 2019-06-20
+- Lightning Storm (do-over due to storm)
 
 ### 2019-05-16
 - Lightning Storm
