@@ -20,7 +20,7 @@
 ### 2019-08-15
 
 ### 2019-07-18
-- David Giard
+- David Giard - Azure Functions
 
 ### 2019-06-20
 - Lightning Storm (do-over due to storm)
