@@ -16,6 +16,7 @@
 ### 2019-10-17
 
 ### 2019-09-19
+- David/Tre - Functional C#
 
 ### 2019-08-15
 - Sasha - Raspberry Pi
