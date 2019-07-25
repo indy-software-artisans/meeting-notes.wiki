@@ -18,6 +18,7 @@
 ### 2019-09-19
 
 ### 2019-08-15
+- Sasha - Raspberry Pi
 
 ### 2019-07-18
 - David Giard - Azure Functions
