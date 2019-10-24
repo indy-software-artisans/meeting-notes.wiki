@@ -32,10 +32,12 @@
 #### 2020-02-20
 
 #### 2020-01-16
+- Fishbowl - Mentoring
 
 ### 2019->2020
 
 #### 2019-12-19
+- David - Model Checking (Strange Loop video + presentation + group discussion)
 
 #### 2019-11-21
 - AutoML - Shane
