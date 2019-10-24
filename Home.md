@@ -15,7 +15,7 @@
 - AutoML - Shane
 
 ### 2019-10-17
-- Fishbowl or Fancher
+- Fancher - Postman
 
 ### 2019-09-19
 - David/Tre - Functional C#
